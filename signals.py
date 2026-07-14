@@ -1,9 +1,7 @@
 import numpy as np
-from scipy import signal
 
 
 def generate_sine(amplitude, frequency, phase, duration, sampling_rate):
-
     t = np.linspace(
         0,
         duration,
